@@ -1,4 +1,8 @@
 # Superstore Sales EDA
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Type](https://img.shields.io/badge/Type-Portfolio%20Project-orange)
 ### Exploratory Data Analysis & Business Insights
 **Author:** [@pardisHpa](https://github.com/pardisHpa)
 
